@@ -1,2 +1,16 @@
-# simple-responsive-website
-I built a simple responsive website using HTML and CSS. The project includes a clean layout, responsive design for mobile and desktop, and basic styling using CSS. This project helped me understand webpage structure, layouts, and responsive design fundamentals.
+# Simple Responsive Website
+
+This is a beginner-friendly responsive website built using HTML and CSS.
+
+## Features
+- Clean layout
+- Responsive design for mobile and desktop
+- Simple structure using HTML
+- Styling with CSS
+
+## Technologies Used
+- HTML
+- CSS
+
+## Purpose
+This project was created to practice basic web development concepts and responsive design.
